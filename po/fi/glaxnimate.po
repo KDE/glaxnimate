@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: glaxnimate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:11+0000\n"
-"PO-Revision-Date: 2026-10-09 09:54+0300\n"
+"PO-Revision-Date: 2026-11-30 21:15+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -3406,7 +3406,7 @@ msgstr "Tiedoston metatiedot"
 #: src/gui/widgets/dialogs/document_metadata_dialog.ui:38
 #, kde-format
 msgid "Common"
-msgstr ""
+msgstr "Yleinen"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #. i18n: ectx: property (text), widget (QLabel, label_3)
@@ -4230,7 +4230,7 @@ msgstr "Erotus"
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:731
 #, kde-format
 msgid "Intersect"
-msgstr ""
+msgstr "Leikkaus"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:734
 #, kde-format
@@ -4240,7 +4240,7 @@ msgstr ""
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:738
 #, kde-format
 msgid "Reverse"
-msgstr ""
+msgstr "Käänteinen"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:742
 #, kde-format
@@ -4265,18 +4265,17 @@ msgstr "Symmetrinen"
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:752
 #, kde-format
 msgid "Make segments straight"
-msgstr ""
+msgstr "Suorista segmentit"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:753
 #, kde-format
 msgid "Make segments curved"
-msgstr ""
+msgstr "Käyristä segmentit"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:799
-#, fuzzy, kde-format
-#| msgid "Remove text from path"
+#, kde-format
 msgid "Reverse path"
-msgstr "Poista teksti polulta"
+msgstr "Käännä polku"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:897
 #, kde-format
@@ -5290,7 +5289,7 @@ msgstr ""
 #: src/gui/widgets/menus/node_menu.cpp:363
 #, kde-format
 msgid "Reset Transform"
-msgstr ""
+msgstr "Palauta muunnos"
 
 #: src/gui/widgets/menus/node_menu.cpp:101
 #, kde-format
@@ -5597,7 +5596,7 @@ msgstr "Viimeisimpiä tiedostoja enintään"
 #: src/gui/widgets/settings/settings_dialog.cpp:254
 #: src/gui/widgets/settings/settings_dialog.cpp:255
 msgid "Number of items to show in the recent files menu"
-msgstr ""
+msgstr "Viimeaikaisten tiedostojen valikossa näytettävien kohteiden määrä"
 
 #: src/gui/widgets/settings/settings_dialog.cpp:255
 msgid "Backup Frequency"
