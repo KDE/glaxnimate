@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: glaxnimate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-18 01:07+0000\n"
-"PO-Revision-Date: 2026-10-09 09:54+0300\n"
+"PO-Revision-Date: 2026-11-30 21:15+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -201,10 +201,9 @@ msgstr "käytä"
 
 #. i18n: file: src/core/glaxnimate/model/transform.hpp
 #. i18n: Property name
-#, fuzzy, kde-format
-#| msgid "Duration"
+#, kde-format
 msgid "rotation"
-msgstr "Kesto"
+msgstr "kierto"
 
 #. i18n: file: src/core/glaxnimate/model/assets/composition.hpp
 #. i18n: Property name
@@ -1025,10 +1024,9 @@ msgid "Convert %1 to path"
 msgstr "Muunna %1 poluksi"
 
 #: src/core/glaxnimate/command/shape_commands.cpp:242
-#, fuzzy, kde-format
-#| msgid "Remove text from path"
+#, kde-format
 msgid "Reverse path"
-msgstr "Poista teksti polulta"
+msgstr "Käännä polku"
 
 #: src/core/glaxnimate/command/shape_commands.cpp:267
 #: src/gui/widgets/menus/node_menu.cpp:363
@@ -1229,10 +1227,9 @@ msgid "Invalid parent layer %1"
 msgstr "Virheellinen emotaso %1"
 
 #: src/core/glaxnimate/io/lottie/lottie_importer.hpp:316
-#, fuzzy, kde-format
-#| msgid "Missing layer type for %1"
+#, kde-format
 msgid "Missing type for layer %1"
-msgstr "Puuttuva tasotyyppi: %1"
+msgstr "Tasolta %1 puuttuu tyyppi"
 
 #: src/core/glaxnimate/io/lottie/lottie_importer.hpp:390
 #, kde-format
@@ -1787,10 +1784,9 @@ msgid "Cairo Renderer"
 msgstr "Cairo-hahmonnin"
 
 #: src/core/glaxnimate/module/cairo/pdf_format.cpp:40
-#, fuzzy, kde-format
-#| msgid "Could not create snippet: `%1`"
+#, kde-format
 msgid "Could not create PDF surface: %1"
-msgstr "Ei voitu luoda leikettä: ”%1”"
+msgstr "Ei voitu luoda PDF-pintaa: %1"
 
 #: src/core/glaxnimate/module/cairo/pdf_format.hpp:20
 #, kde-format
@@ -1798,10 +1794,9 @@ msgid "Portable Document Format"
 msgstr "PDF"
 
 #: src/core/glaxnimate/module/cairo/postscript_format.cpp:38
-#, fuzzy, kde-format
-#| msgid "Could not create snippet: `%1`"
+#, kde-format
 msgid "Could not create PostScript surface: %1"
-msgstr "Ei voitu luoda leikettä: ”%1”"
+msgstr "Ei voitu luoda PostScript-pintaa: %1"
 
 #: src/core/glaxnimate/module/cairo/postscript_format.hpp:20
 #, kde-format
@@ -3573,7 +3568,7 @@ msgstr "Tiedoston metatiedot"
 #: src/gui/widgets/dialogs/document_metadata_dialog.ui:38
 #, kde-format
 msgid "Common"
-msgstr ""
+msgstr "Yleinen"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #. i18n: ectx: property (text), widget (QLabel, label_3)
@@ -3796,12 +3791,11 @@ msgid "Warning"
 msgstr "Varoitus"
 
 #: src/gui/widgets/dialogs/glaxnimate_window.cpp:292
-#, fuzzy, kde-format
-#| msgid "Delete Selected"
+#, kde-format
 msgid "Delete keyframe"
 msgid_plural "Delete keyframes"
-msgstr[0] "Poista valitut"
-msgstr[1] "Poista valitut"
+msgstr[0] "Poista avainkuva"
+msgstr[1] "Poista avainkuvat"
 
 #: src/gui/widgets/dialogs/gw_impl_document.cpp:139
 #, kde-format
@@ -4161,16 +4155,14 @@ msgid "Flip View"
 msgstr "Pyöräytä näkymä"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:497
-#, fuzzy, kde-format
-#| msgid "Mask"
+#, kde-format
 msgid "Focus Mode"
-msgstr "Peite"
+msgstr "Keskittymistila"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:506
-#, fuzzy, kde-format
-#| msgid "Render Single Frame"
+#, kde-format
 msgid "Render Single Frame…"
-msgstr "Hahmonna yksittäinen kuva"
+msgstr "Hahmonna yksittäinen kuva…"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:512
 #, kde-format
@@ -4397,7 +4389,7 @@ msgstr "Erotus"
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:869
 #, kde-format
 msgid "Intersect"
-msgstr ""
+msgstr "Leikkaus"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:872
 #: src/gui/widgets/enum_combo.cpp:147
@@ -4408,7 +4400,7 @@ msgstr ""
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:876
 #, kde-format
 msgid "Reverse"
-msgstr ""
+msgstr "Käänteinen"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:880
 #, kde-format
@@ -4433,12 +4425,12 @@ msgstr "Symmetrinen"
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:890
 #, kde-format
 msgid "Make segments straight"
-msgstr ""
+msgstr "Suorista segmentit"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:891
 #, kde-format
 msgid "Make segments curved"
-msgstr ""
+msgstr "Käyristä segmentit"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:1037
 #, kde-format
@@ -5619,7 +5611,7 @@ msgstr "Silmukka %1"
 #: src/gui/widgets/menus/node_menu.cpp:285
 #, kde-format
 msgid "Reset Transform"
-msgstr ""
+msgstr "Palauta muunnos"
 
 #: src/gui/widgets/menus/node_menu.cpp:112
 #, kde-format
@@ -5640,7 +5632,7 @@ msgstr "Muunna %1 → %2"
 #: src/gui/widgets/menus/node_menu.cpp:300
 #, kde-format
 msgid "Anchor Point to Center"
-msgstr ""
+msgstr "Ankkuroi piste keskelle"
 
 #: src/gui/widgets/menus/node_menu.cpp:313
 #, kde-format
@@ -5913,7 +5905,7 @@ msgstr "Kankaan hahmonnuksen laatu"
 
 #: src/gui/widgets/settings/settings_dialog.cpp:241
 msgid "Display quality within the app, does not affect exports"
-msgstr ""
+msgstr "Näytä sovelluksessa laatu; ei vaikuta vienteihin"
 
 #: src/gui/widgets/settings/settings_dialog.cpp:243
 msgid "Icon Theme"
@@ -5962,7 +5954,7 @@ msgstr "Viimeisimpiä tiedostoja enintään"
 #: src/gui/widgets/settings/settings_dialog.cpp:260
 #: src/gui/widgets/settings/settings_dialog.cpp:261
 msgid "Number of items to show in the recent files menu"
-msgstr ""
+msgstr "Viimeaikaisten tiedostojen valikossa näytettävien kohteiden määrä"
 
 #: src/gui/widgets/settings/settings_dialog.cpp:261
 msgid "Backup Frequency"
