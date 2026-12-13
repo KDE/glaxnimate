@@ -165,7 +165,7 @@ msgstr "不透明度"
 #. i18n: Property name
 #, kde-format
 msgid "image"
-msgstr ""
+msgstr "图像"
 
 #. i18n: file: src/core/glaxnimate/model/shapes/style/stroke.hpp
 #. i18n: Property name
@@ -201,7 +201,7 @@ msgstr ""
 #. i18n: Property name
 #, kde-format
 msgid "rotation"
-msgstr ""
+msgstr "旋转"
 
 #. i18n: file: src/core/glaxnimate/model/assets/composition.hpp
 #. i18n: Property name
@@ -963,7 +963,7 @@ msgstr "伸展时间"
 #, kde-format
 msgid "Paste keyframe"
 msgid_plural "Paste keyframes"
-msgstr[0] ""
+msgstr[0] "粘贴关键帧"
 
 #: src/core/glaxnimate/command/object_list_commands.hpp:26
 #, kde-format
@@ -1023,12 +1023,12 @@ msgstr "预合成"
 #: src/core/glaxnimate/command/shape_commands.cpp:308
 #, kde-format
 msgid "Set End Time"
-msgstr ""
+msgstr "设置结束时间"
 
 #: src/core/glaxnimate/command/shape_commands.cpp:345
 #, kde-format
 msgid "Set Start Time"
-msgstr ""
+msgstr "设置开始时间"
 
 #: src/core/glaxnimate/command/structure_commands.cpp:73
 #, kde-format
@@ -1050,7 +1050,7 @@ msgstr "Glaxnimate Animation"
 #: src/core/glaxnimate/io/glaxnimate/glaxnimate_html_format.hpp:20
 #, kde-format
 msgid "Glaxnimate HTML Preview"
-msgstr ""
+msgstr "Glaxnimate HTML 预览"
 
 #: src/core/glaxnimate/io/glaxnimate/glaxnimate_importer.cpp:21
 #: src/core/glaxnimate/io/glaxnimate/glaxnimate_mime.cpp:86
@@ -1139,7 +1139,7 @@ msgstr ""
 #: src/core/glaxnimate/io/lottie/lottie_exporter.hpp:732
 #, kde-format
 msgid "%1 is an unsupported shape of type %2"
-msgstr ""
+msgstr "%1 是类型 %2 不支持的形状"
 
 #: src/core/glaxnimate/io/lottie/lottie_exporter.hpp:757
 #, kde-format
@@ -1196,12 +1196,12 @@ msgstr "LottieHTML预览"
 #: src/core/glaxnimate/io/lottie/lottie_importer.hpp:190
 #, kde-format
 msgid "Mask parent %1 of layer %2 could not be found"
-msgstr ""
+msgstr "无法找到图层 %2 的父蒙版 %1"
 
 #: src/core/glaxnimate/io/lottie/lottie_importer.hpp:200
 #, kde-format
 msgid "Mask parent of layer %1 could not be found"
-msgstr ""
+msgstr "无法找到图层 %1 的蒙版"
 
 #: src/core/glaxnimate/io/lottie/lottie_importer.hpp:219
 #, kde-format
@@ -1211,7 +1211,7 @@ msgstr "无效的父级图层%1"
 #: src/core/glaxnimate/io/lottie/lottie_importer.hpp:316
 #, kde-format
 msgid "Missing type for layer %1"
-msgstr ""
+msgstr "图层 %1 缺少类型"
 
 #: src/core/glaxnimate/io/lottie/lottie_importer.hpp:390
 #, kde-format
@@ -1444,12 +1444,12 @@ msgstr "扩展形状"
 #: src/core/glaxnimate/model/animation/meta_animatable.cpp:118
 #, kde-format
 msgid "Set keyframe transition"
-msgstr ""
+msgstr "设置关键帧过渡"
 
 #: src/core/glaxnimate/model/animation/meta_animatable.cpp:137
 #, kde-format
 msgid "Move Keyframe"
-msgstr ""
+msgstr "移动关键帧"
 
 #: src/core/glaxnimate/model/animation_container.cpp:54
 #, kde-format
@@ -1763,27 +1763,27 @@ msgstr "变换"
 #: src/core/glaxnimate/module/cairo/cairo_module.hpp:16
 #, kde-format
 msgid "Cairo Renderer"
-msgstr ""
+msgstr "Cairo 渲染器"
 
 #: src/core/glaxnimate/module/cairo/pdf_format.cpp:40
 #, kde-format
 msgid "Could not create PDF surface: %1"
-msgstr ""
+msgstr "无法创建 PDF 表面：%1"
 
 #: src/core/glaxnimate/module/cairo/pdf_format.hpp:20
 #, kde-format
 msgid "Portable Document Format"
-msgstr ""
+msgstr "便携式文档格式（PDF）"
 
 #: src/core/glaxnimate/module/cairo/postscript_format.cpp:38
 #, kde-format
 msgid "Could not create PostScript surface: %1"
-msgstr ""
+msgstr "无法创建 PostScript 表面：%1"
 
 #: src/core/glaxnimate/module/cairo/postscript_format.hpp:20
 #, kde-format
 msgid "PostScript"
-msgstr ""
+msgstr "PostScript"
 
 #: src/core/glaxnimate/module/extraformats/aep/aep_format.cpp:32
 #, kde-format
@@ -1813,17 +1813,17 @@ msgstr ""
 #: src/core/glaxnimate/module/extraformats/aep/aep_loader.cpp:221
 #, kde-format
 msgid "Layer #%1"
-msgstr ""
+msgstr "图层 #%1"
 
 #: src/core/glaxnimate/module/extraformats/aep/aep_loader.cpp:279
 #, kde-format
 msgid "Parent #%1 of layer %2 could not be found"
-msgstr ""
+msgstr "无法找到图层 %2 的父图层 #%1"
 
 #: src/core/glaxnimate/module/extraformats/aep/aep_loader.cpp:292
 #, kde-format
 msgid "Mask parent #%1 of layer %2 could not be found"
-msgstr ""
+msgstr "无法找到图层 %2 的父蒙版 #%1"
 
 #: src/core/glaxnimate/module/extraformats/aep/aep_loader.cpp:581
 #, kde-format
@@ -1973,7 +1973,7 @@ msgstr ""
 #: src/core/glaxnimate/module/extraformats/extraformats_module.hpp:16
 #, kde-format
 msgid "Extra Formats"
-msgstr ""
+msgstr "额外格式"
 
 #: src/core/glaxnimate/module/extraformats/rive/rive_exporter.hpp:359
 #, kde-format
@@ -2110,22 +2110,22 @@ msgstr ""
 #: src/core/glaxnimate/module/gzip/gzip-kde.cpp:84
 #, kde-format
 msgid "Gzip stream already open"
-msgstr ""
+msgstr "Gzip流已经打开了"
 
 #: src/core/glaxnimate/module/gzip/gzip-zlib.cpp:99
 #, kde-format
 msgid "ZLib %1%2 returned %3"
-msgstr ""
+msgstr "ZLib %1%2 返回了 %3"
 
 #: src/core/glaxnimate/module/gzip/gzip_module.hpp:16
 #, kde-format
 msgid "Gzip Compression"
-msgstr ""
+msgstr "Gzip压缩"
 
 #: src/core/glaxnimate/module/gzip/svgz_format.hpp:22
 #, kde-format
 msgid "Compressed SVG"
-msgstr ""
+msgstr "压缩的 SVG"
 
 #: src/core/glaxnimate/module/gzip/tgs_format.cpp:44
 #, kde-format
@@ -2140,7 +2140,7 @@ msgstr "渐变描边并非官方支持"
 #: src/core/glaxnimate/module/gzip/tgs_format.cpp:58
 #, kde-format
 msgid "Masks are not officially supported"
-msgstr ""
+msgstr "蒙版功能并非官方支持"
 
 #: src/core/glaxnimate/module/gzip/tgs_format.cpp:62
 #, kde-format
@@ -2175,12 +2175,12 @@ msgstr "Telegram动画贴纸"
 #: src/core/glaxnimate/module/module.cpp:41
 #, kde-format
 msgid "Glaxnimate Core"
-msgstr ""
+msgstr "Glaxnimate 核心"
 
 #: src/core/glaxnimate/module/thorvg/thorvg_module.hpp:16
 #, kde-format
 msgid "ThorVG Renderer"
-msgstr ""
+msgstr "ThorVG 渲染器"
 
 #: src/core/glaxnimate/module/video/video_format.cpp:73
 #, kde-format
@@ -2343,17 +2343,17 @@ msgstr "视频"
 #: src/core/glaxnimate/module/video/video_module.hpp:16
 #, kde-format
 msgid "Video Format Support"
-msgstr ""
+msgstr "视频格式支持"
 
 #: src/core/glaxnimate/script/register_impl.hpp:234
 #, kde-format
 msgid "Cannot allocate argument"
-msgstr ""
+msgstr "无法分配参数"
 
 #: src/core/glaxnimate/script/register_impl.hpp:250
 #, kde-format
 msgid "Cannot allocate return value"
-msgstr ""
+msgstr "无法分配返回值"
 
 #: src/gui/cli.cpp:27
 #, kde-format
@@ -2596,7 +2596,7 @@ msgstr ""
 #, kde-format
 msgctxt "Package install status"
 msgid "Some files failed to extract"
-msgstr ""
+msgstr "某些文件展开失败"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, EmojiSetDialog)
 #: src/gui/emoji/emoji_set_dialog.ui:21
@@ -2684,22 +2684,22 @@ msgstr ""
 #: src/gui/glaxnimate_app.cpp:201
 #, kde-format
 msgid "OpenGL"
-msgstr ""
+msgstr "OpenGL"
 
 #: src/gui/glaxnimate_app.cpp:202
 #, kde-format
 msgid "Hardware-accelerated graphics."
-msgstr ""
+msgstr "硬件加速图形。"
 
 #: src/gui/glaxnimate_app.cpp:208
 #, kde-format
 msgid "OpenGL Renderer"
-msgstr ""
+msgstr "OpenGL 渲染器"
 
 #: src/gui/glaxnimate_app.cpp:231
 #, kde-format
 msgid "Copyright © 2019-2026"
-msgstr ""
+msgstr "Copyright © 2019-2026"
 
 #: src/gui/glaxnimate_app.cpp:240
 #, kde-format
@@ -2802,7 +2802,7 @@ msgstr ""
 #: src/gui/glaxnimateui.rc:176
 #, kde-format
 msgid "Keyframe Transition"
-msgstr ""
+msgstr "关键帧过渡"
 
 #. i18n: ectx: Menu (plugins)
 #: src/gui/glaxnimateui.rc:217 src/gui/settings/plugin_settings_group.hpp:23
@@ -2963,7 +2963,7 @@ msgstr ""
 #: src/gui/item_models/property_model_full.cpp:462
 #, kde-format
 msgid "Mask Mode"
-msgstr ""
+msgstr "蒙版模式"
 
 #: src/gui/item_models/python_snippet_model.hpp:36
 #, kde-format
@@ -3006,7 +3006,7 @@ msgctxt ""
 "%5 is the file name, %1 × %2 is the size, %3 is the aspect ratio, %4 is the "
 "frame rate"
 msgid "%5 — %1 × %2 %3 %4 fps"
-msgstr ""
+msgstr "%5 — %1 × %2 %3 %4 fps"
 
 #: src/gui/settings/document_templates.cpp:178
 #, kde-format
@@ -3026,7 +3026,7 @@ msgstr ""
 #: src/gui/style/property_delegate.cpp:52
 #, kde-format
 msgid "%1% × %2%"
-msgstr ""
+msgstr "%1% × %2%"
 
 #: src/gui/style/property_delegate.cpp:72
 #, kde-format
@@ -3348,7 +3348,7 @@ msgstr ""
 #: src/gui/widgets/dialogs/about_env_dialog.ui:306
 #, kde-format
 msgid "Single Frame Output Formats "
-msgstr ""
+msgstr "单帧输出格式 "
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ColorQuantizationDialog)
 #: src/gui/widgets/dialogs/color_quantization_dialog.ui:21
@@ -3765,7 +3765,7 @@ msgstr "警告"
 #, kde-format
 msgid "Delete keyframe"
 msgid_plural "Delete keyframes"
-msgstr[0] ""
+msgstr[0] "删除关键帧"
 
 #: src/gui/widgets/dialogs/gw_impl_document.cpp:139
 #, kde-format
@@ -4074,7 +4074,7 @@ msgstr ""
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:411
 #, kde-format
 msgid "Grid"
-msgstr ""
+msgstr "网格"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:450
 #, kde-format
@@ -4104,7 +4104,7 @@ msgstr ""
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:481
 #, kde-format
 msgid "Mobile"
-msgstr ""
+msgstr "移动设备"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, btn_angle_reset)
 #. i18n: ectx: property (text), widget (QToolButton, btn_angle_reset)
@@ -4127,12 +4127,12 @@ msgstr "翻转视图"
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:497
 #, kde-format
 msgid "Focus Mode"
-msgstr ""
+msgstr "专注模式"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:506
 #, kde-format
 msgid "Render Single Frame…"
-msgstr ""
+msgstr "渲染单帧…"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:512
 #, kde-format
@@ -4333,7 +4333,7 @@ msgstr "自定义…..."
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:800
 #, kde-format
 msgid "Apply %1 keyframe transition"
-msgstr ""
+msgstr "应用 %1 关键帧过渡"
 
 #: src/gui/widgets/dialogs/gw_impl_ui.cpp:855
 #, kde-format
@@ -4512,7 +4512,7 @@ msgstr "问题"
 #: src/gui/widgets/dialogs/keyframe_editor_dialog.hpp:24
 #, kde-format
 msgid "Transition Editor"
-msgstr ""
+msgstr "过渡编辑器"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ResizeDialog)
 #: src/gui/widgets/dialogs/resize_dialog.cpp:28
@@ -4592,7 +4592,7 @@ msgstr ""
 #: src/gui/widgets/dialogs/startup_dialog.cpp:131
 #, kde-format
 msgid "%1 fps"
-msgstr ""
+msgstr "%1 fps"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, StartupDialog)
 #: src/gui/widgets/dialogs/startup_dialog.ui:18
@@ -4983,19 +4983,19 @@ msgstr ""
 #: src/gui/widgets/docks/dock_grid.ui:21
 #, kde-format
 msgid "Configure Grid"
-msgstr ""
+msgstr "配置网格"
 
 #. i18n: ectx: property (text), widget (QCheckBox, check_enable)
 #: src/gui/widgets/docks/dock_grid.ui:52
 #, kde-format
 msgid "Enable Grid"
-msgstr ""
+msgstr "启用网格"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: src/gui/widgets/docks/dock_grid.ui:77
 #, kde-format
 msgid "X"
-msgstr ""
+msgstr "X"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, combo_shape)
 #. i18n: ectx: property (toolTip), widget (QToolButton, button_cap_square)
@@ -5011,13 +5011,13 @@ msgstr ""
 #: src/gui/widgets/docks/dock_grid.ui:93
 #, kde-format
 msgid "Triangle"
-msgstr ""
+msgstr "三角形"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, spin_size)
 #: src/gui/widgets/docks/dock_grid.ui:124
 #, kde-format
 msgid "px"
-msgstr ""
+msgstr "px"
 
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, spin_angle)
 #: src/gui/widgets/docks/dock_grid.ui:140
@@ -5263,67 +5263,67 @@ msgstr "多边形"
 #: src/gui/widgets/enum_combo.cpp:113
 #, kde-format
 msgid "No Mask"
-msgstr ""
+msgstr "无蒙版"
 
 #: src/gui/widgets/enum_combo.cpp:115
 #, kde-format
 msgid "Alpha Mask"
-msgstr ""
+msgstr "透明度蒙版"
 
 #: src/gui/widgets/enum_combo.cpp:117
 #, kde-format
 msgid "Luma Mask"
-msgstr ""
+msgstr "Luma 蒙版"
 
 #: src/gui/widgets/enum_combo.cpp:125
 #, kde-format
 msgid "Normal"
-msgstr ""
+msgstr "正常"
 
 #: src/gui/widgets/enum_combo.cpp:127
 #, kde-format
 msgid "Multiply"
-msgstr ""
+msgstr "正片叠底 (相乘)"
 
 #: src/gui/widgets/enum_combo.cpp:129
 #, kde-format
 msgid "Screen"
-msgstr ""
+msgstr "滤色"
 
 #: src/gui/widgets/enum_combo.cpp:131
 #, kde-format
 msgid "Overlay"
-msgstr ""
+msgstr "叠加"
 
 #: src/gui/widgets/enum_combo.cpp:133
 #, kde-format
 msgid "Darken"
-msgstr ""
+msgstr "变暗"
 
 #: src/gui/widgets/enum_combo.cpp:135
 #, kde-format
 msgid "Lighten"
-msgstr ""
+msgstr "变亮"
 
 #: src/gui/widgets/enum_combo.cpp:137
 #, kde-format
 msgid "Color Dodge"
-msgstr ""
+msgstr "颜色减淡"
 
 #: src/gui/widgets/enum_combo.cpp:139
 #, kde-format
 msgid "Color Burn"
-msgstr ""
+msgstr "颜色加深"
 
 #: src/gui/widgets/enum_combo.cpp:141
 #, kde-format
 msgid "Hard Light"
-msgstr ""
+msgstr "强光"
 
 #: src/gui/widgets/enum_combo.cpp:143
 #, kde-format
 msgid "Soft Light"
-msgstr ""
+msgstr "柔光"
 
 #. i18n: ectx: property (toolTip), widget (color_widgets::HueSlider, slider_hsv_hue)
 #. i18n: ectx: property (toolTip), widget (QLabel, label)
@@ -5356,7 +5356,7 @@ msgstr ""
 #: src/gui/widgets/enum_combo.cpp:155
 #, kde-format
 msgid "Luminosity"
-msgstr ""
+msgstr "明度"
 
 #: src/gui/widgets/font/external_font_widget.cpp:127
 #, kde-format
@@ -5547,7 +5547,7 @@ msgstr ""
 #: src/gui/widgets/menus/animated_property_menu.cpp:51
 #, kde-format
 msgid "Repeat until composition ends"
-msgstr ""
+msgstr "重复直到合成结束"
 
 #: src/gui/widgets/menus/animated_property_menu.cpp:61
 #: src/gui/widgets/timeline/compound_timeline_widget.cpp:176
@@ -5558,7 +5558,7 @@ msgstr ""
 #: src/gui/widgets/menus/animated_property_menu.cpp:62
 #, kde-format
 msgid "Perfect Loop"
-msgstr ""
+msgstr "完美循环"
 
 #: src/gui/widgets/menus/animated_property_menu.cpp:63
 #, kde-format
@@ -5574,7 +5574,7 @@ msgstr ""
 #: src/gui/widgets/menus/animated_property_menu.cpp:131
 #, kde-format
 msgid "Loop %1"
-msgstr ""
+msgstr "循环 %1"
 
 #: src/gui/widgets/menus/node_menu.cpp:60
 #: src/gui/widgets/menus/node_menu.cpp:285
@@ -5601,7 +5601,7 @@ msgstr "%1转换为%2"
 #: src/gui/widgets/menus/node_menu.cpp:300
 #, kde-format
 msgid "Anchor Point to Center"
-msgstr ""
+msgstr "锚点设为中点"
 
 #: src/gui/widgets/menus/node_menu.cpp:313
 #, kde-format
@@ -5611,7 +5611,7 @@ msgstr ""
 #: src/gui/widgets/menus/node_menu.cpp:324
 #, kde-format
 msgid "Blend Mode"
-msgstr ""
+msgstr "混合模式"
 
 #: src/gui/widgets/menus/node_menu.cpp:350
 #: src/gui/widgets/menus/node_menu.cpp:351
@@ -5632,7 +5632,7 @@ msgstr "转换为编组"
 #: src/gui/widgets/menus/node_menu.cpp:368
 #, kde-format
 msgid "Inverted"
-msgstr ""
+msgstr "反转"
 
 #: src/gui/widgets/menus/node_menu.cpp:382
 #, kde-format
@@ -5840,12 +5840,12 @@ msgstr "服务"
 #: src/gui/widgets/settings/settings_dialog.cpp:231
 #, kde-format
 msgid "Best Quality"
-msgstr ""
+msgstr "最佳质量"
 
 #: src/gui/widgets/settings/settings_dialog.cpp:232
 #, kde-format
 msgid "Reduced Size (Performance)"
-msgstr ""
+msgstr "缩小大小（性能）"
 
 #: src/gui/widgets/settings/settings_dialog.cpp:234
 msgctxt "Settings"
@@ -5868,11 +5868,11 @@ msgstr ""
 
 #: src/gui/widgets/settings/settings_dialog.cpp:241
 msgid "Canvas Render Quality"
-msgstr ""
+msgstr "画布渲染质量"
 
 #: src/gui/widgets/settings/settings_dialog.cpp:241
 msgid "Display quality within the app, does not affect exports"
-msgstr ""
+msgstr "应用内显示的质量，不影响导出"
 
 #: src/gui/widgets/settings/settings_dialog.cpp:243
 msgid "Icon Theme"
@@ -5941,7 +5941,7 @@ msgstr "颜色模式"
 #: src/gui/widgets/shape_style/color_selector.ui:31
 #, kde-format
 msgid "Wheel"
-msgstr ""
+msgstr "滚轮"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, combo_box)
 #: src/gui/widgets/shape_style/color_selector.ui:36
@@ -6381,7 +6381,7 @@ msgstr ""
 #: src/gui/widgets/spin2d.cpp:242
 #, kde-format
 msgid "Lock aspect ratio"
-msgstr ""
+msgstr "锁定宽高比"
 
 #: src/gui/widgets/tab_bar/composition_tab_bar.cpp:86
 #, kde-format
